@@ -1,0 +1,21 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+
+# Local configuration
+config.local.*
+*.secret
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
